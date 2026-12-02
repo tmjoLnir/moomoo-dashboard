@@ -60,7 +60,7 @@
       ["Entry", (t) => money(t.entry)],
       ["Stop", (t) => money(t.stop)],
       ["Targets", (t) => (t.targets || []).map((x) => `${money(x.price)} (${x.rr.toFixed(1)}R)`).join(" / ") || "–", true],
-      ["Size", (t) => t.shares ? `${t.shares.toLocaleString()} sh` : "–"],
+      ["Size", (t) => t.shares ? `${t.shares.toLocaleString("en-US", { maximumFractionDigits: 4 })} ${t.unit || "sh"}` : "–"],
       ["Verdict", (t) => pill(t.verdict)],
     ];
     const hr = document.createElement("tr");

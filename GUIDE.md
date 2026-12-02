@@ -147,6 +147,8 @@ stop and target lines, upcoming events, news and a trade log for the tickers you
 - **Schema:** see `site/data/trades.json` (the seed) and `validate()` in
   `scripts/trades_data.py`. `status` is one of watching / triggered / stopped /
   target hit / cancelled / closed; `verdict` is hold / exit / watch / stand aside / trim.
+  Optional `unit` labels the size (default `sh`); bitcoin (`CC.BTCUSD`) uses `"unit": "BTC"`
+  with a fractional `shares` quantity.
 - **Stale warning:** after 4 days (`STALE_DAYS` in `site/assets/trades.js`).
 
 The top-5 ranking task now also runs Tue–Sat (6:45 AM Singapore time), so its stale

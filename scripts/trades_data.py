@@ -52,6 +52,8 @@ def validate(d: dict) -> list[str]:
             errs.append(f"{name}: status must be one of {sorted(STATUSES)}")
         if t.get("verdict") not in VERDICTS:
             errs.append(f"{name}: verdict must be one of {sorted(VERDICTS)}")
+        if t.get("unit") is not None and not isinstance(t["unit"], str):
+            errs.append(f"{name}: unit must be a string, e.g. \"BTC\"")
         b = t.get("bars")
         if b and len({len(b.get(k, [])) for k in "tohlcv"}) != 1:
             errs.append(f"{name}: bars arrays differ in length")
