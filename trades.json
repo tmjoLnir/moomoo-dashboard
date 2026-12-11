@@ -1,0 +1,992 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-12T06:25:00+08:00",
+ "session_date": "2026-12-11",
+ "session_note": "Fri Dec 11: the S&P 500 and Nasdaq rebounded while the Dow slipped; chips bounced (Broadcom +8.7%, Micron +6.6%) and Dell fell 8.9% after Nvidia said it will keep ownership of systems it supplies to overseas clouds. SPY $705.29, still below its 50-day ($748.92) and 200-day ($733.24). The Senate advanced (85-14) a House stopgap funding the government to Mar 19 ahead of the Friday-midnight deadline; final passage was pending at the close. Next US session is Mon Dec 14. Crypto reads use the last completed daily bar (midnight ET); weekend bars are reviewed in Tuesday's run.",
+ "account": {
+  "size": 50000,
+  "risk_pct": 0.5,
+  "risk_usd": 250,
+  "note": "Example account. Fills are not visible to Claude: confirm positions in moomoo."
+ },
+ "tickers": [
+  {
+   "code": "US.NVDA",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "close": 127.53,
+   "change_pct": 1.56,
+   "day_low": 123.88,
+   "day_high": 128.92,
+   "extended": "Pre 125.32 (-0.2%) / AH 128.06 (+0.4%)",
+   "volume_ratio": 0.93,
+   "candle": "Hammer-style reversal: opened $125.35, undercut the $124.30 Nov 20 low to a new 52-week low of $123.88, then closed in the upper part of the range at $127.53 (+1.6%) on 0.93x volume; no daily close below $124.30",
+   "status": "cancelled",
+   "verdict": "stand aside",
+   "entry": null,
+   "stop": null,
+   "targets": [],
+   "shares": 0,
+   "levels": {
+    "support": [
+     123.88,
+     124.3
+    ],
+    "resistance": [
+     128.92,
+     132.89,
+     134.39,
+     136.51,
+     141.18
+    ]
+   },
+   "plan": "Stand aside. Friday's undercut and reclaim of $124.30 is a first sign of support, not a setup. Earliest long: a higher low that holds above $123.88, then a green daily close above $132.89, with the stop under that higher low and only if that leaves at least ~2R to $141.18. A daily close below $123.88 means no setup; Lutnick's Dec 17 testimony keeps gap risk high.",
+   "bars": {
+    "t": [
+     "2026-11-13",
+     "2026-11-16",
+     "2026-11-17",
+     "2026-11-18",
+     "2026-11-19",
+     "2026-11-20",
+     "2026-11-23",
+     "2026-11-24",
+     "2026-11-25",
+     "2026-11-27",
+     "2026-11-30",
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10",
+     "2026-12-11"
+    ],
+    "o": [
+     169.6339,
+     158.7613,
+     156.6446,
+     158.936,
+     152.671,
+     143.291,
+     166.7685,
+     158.8461,
+     143.8301,
+     151.6526,
+     147.0849,
+     156.7844,
+     153.1,
+     146.17,
+     140.05,
+     129.68,
+     130.77,
+     129.96,
+     130.735,
+     125.345
+    ],
+    "h": [
+     169.7287,
+     162.9396,
+     157.9376,
+     159.4452,
+     157.8778,
+     143.4957,
+     171.2263,
+     159.6648,
+     150.1301,
+     151.7375,
+     153.2221,
+     159.7247,
+     153.43,
+     152.33,
+     141.18,
+     132.46,
+     132.93,
+     134.39,
+     132.89,
+     128.92
+    ],
+    "l": [
+     158.1373,
+     154.7626,
+     150.0902,
+     150.16,
+     145.4775,
+     124.3013,
+     156.6796,
+     150.2598,
+     140.9447,
+     145.158,
+     146.6406,
+     155.3219,
+     149.22,
+     146.1,
+     136.51,
+     126.54,
+     128.75,
+     128.76,
+     125.08,
+     123.88
+    ],
+    "c": [
+     162.5901,
+     155.8908,
+     155.2119,
+     150.7191,
+     145.7471,
+     125.3297,
+     164.7866,
+     155.1321,
+     149.0618,
+     150.2499,
+     152.3066,
+     156.42,
+     151.72,
+     150.57,
+     138.81,
+     130.87,
+     129.86,
+     132.82,
+     125.57,
+     127.53
+    ],
+    "v": [
+     365796552,
+     333822062,
+     406985086,
+     349791392,
+     322940099,
+     633418432,
+     782593289,
+     386223640,
+     366571889,
+     185759641,
+     282858205,
+     233019827,
+     206435675,
+     265504113,
+     345830899,
+     330566287,
+     230059474,
+     262306841,
+     269217179,
+     271589005
+    ]
+   }
+  },
+  {
+   "code": "US.ANT",
+   "ticker": "ANT",
+   "name": "Anthropic",
+   "close": 121.64,
+   "change_pct": 4.68,
+   "day_low": 114.55,
+   "day_high": 124.0,
+   "extended": "Pre 117.69 (+1.3%) / AH 121.29 (-0.3%)",
+   "volume_ratio": 1.23,
+   "candle": "Green outside-style day: dipped to $114.55 (above the $114.36 and $110.48 lows), then rallied to close near the high at $121.64 (+4.7%) on 1.23x volume; capped at $124.00, just under Thursday's $124.29 rejection",
+   "status": "cancelled",
+   "verdict": "stand aside",
+   "entry": null,
+   "stop": null,
+   "targets": [],
+   "shares": 0,
+   "levels": {
+    "support": [
+     114.55,
+     114.36,
+     110.48
+    ],
+    "resistance": [
+     124.0,
+     124.29,
+     126.0,
+     128.27
+    ]
+   },
+   "plan": "Stand aside into the Dec 15 unlock (up to 303M shares), one session away; underwriter research initiations land Monday when the quiet period ends, so expect a volatile open. Reassess after Dec 15: a daily close above $124.29 (two failed tests at $124) or a base holding $110.48-115 with a green daily close, stop below $110.48.",
+   "note": "Claude is made by Anthropic; this call is based on price data only.",
+   "bars": {
+    "t": [
+     "2026-11-19",
+     "2026-11-20",
+     "2026-11-23",
+     "2026-11-24",
+     "2026-11-25",
+     "2026-11-27",
+     "2026-11-30",
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10",
+     "2026-12-11"
+    ],
+    "o": [
+     111.5,
+     89.86,
+     93.645,
+     83.4,
+     77.93,
+     84.99,
+     96.62,
+     104.89,
+     106.9,
+     116.835,
+     120.52,
+     118.8,
+     114.595,
+     115.855,
+     120.18,
+     117.55
+    ],
+    "h": [
+     115.1,
+     92.56,
+     94.24,
+     83.49,
+     85.92,
+     93.39,
+     109,
+     113.163,
+     114.77,
+     123.2,
+     128.27,
+     120.15,
+     120.24,
+     121.55,
+     124.29,
+     124.0
+    ],
+    "l": [
+     92.72,
+     83.05,
+     84.61,
+     75.61,
+     73.85,
+     84.51,
+     95.66,
+     101.4,
+     106.3106,
+     115.5,
+     111.52,
+     113.73,
+     110.48,
+     114.36,
+     115.05,
+     114.55
+    ],
+    "c": [
+     97.17,
+     88.91,
+     87.64,
+     81.905,
+     82.79,
+     91.88,
+     106.45,
+     110.76,
+     111.78,
+     121.04,
+     126.0,
+     115.68,
+     116.8,
+     118.47,
+     116.2,
+     121.64
+    ],
+    "v": [
+     857312347,
+     400460284,
+     254101726,
+     313046176,
+     293740430,
+     143747654,
+     378657615,
+     180832915,
+     131169035,
+     178704562,
+     189537306,
+     111396529,
+     98310861,
+     73983227,
+     83772696,
+     137791977
+    ]
+   }
+  },
+  {
+   "code": "US.GRAB",
+   "ticker": "GRAB",
+   "name": "Grab Holdings",
+   "close": 2.79,
+   "change_pct": 2.95,
+   "day_low": 2.715,
+   "day_high": 2.82,
+   "extended": "Pre 2.74 (+1.1%) / AH 2.80 (+0.3%)",
+   "volume_ratio": 0.81,
+   "candle": "Green recovery: opened $2.735, held $2.715 (3.5 cents above the $2.68 stop) and closed $2.79 (+3.0%) near the $2.82 high on light 0.81x volume; back above the $2.74 warning level but 1 cent short of the $2.80 close that cancels it",
+   "status": "triggered",
+   "verdict": "hold",
+   "entry": 2.78,
+   "stop": 2.68,
+   "targets": [
+    {
+     "price": 3.14,
+     "rr": 3.6
+    },
+    {
+     "price": 3.48,
+     "rr": 7.0
+    }
+   ],
+   "shares": 1785,
+   "levels": {
+    "support": [
+     2.715,
+     2.7,
+     2.67
+    ],
+    "resistance": [
+     2.8,
+     2.82,
+     2.87,
+     2.98,
+     3.14
+    ]
+   },
+   "plan": "Hold, stop $2.68 (unchanged). Friday reclaimed $2.74; a daily close above $2.80 cancels the warning, then $2.87 and $2.98 restart the move to T1 $3.14. Price is 11 cents above the stop over a weekend, so a gap below $2.68 at Monday's open would fill worse; the $2.67-2.70 lows are the last support.",
+   "bars": {
+    "t": [
+     "2026-11-13",
+     "2026-11-16",
+     "2026-11-17",
+     "2026-11-18",
+     "2026-11-19",
+     "2026-11-20",
+     "2026-11-23",
+     "2026-11-24",
+     "2026-11-25",
+     "2026-11-27",
+     "2026-11-30",
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10",
+     "2026-12-11"
+    ],
+    "o": [
+     3.23,
+     3.195,
+     3.21,
+     3.175,
+     3.15,
+     2.882,
+     2.87,
+     2.77,
+     2.73,
+     2.9,
+     2.88,
+     2.86,
+     2.86,
+     2.82,
+     2.82,
+     2.798,
+     2.78,
+     2.795,
+     2.77,
+     2.735
+    ],
+    "h": [
+     3.28,
+     3.27,
+     3.24,
+     3.22,
+     3.1554,
+     2.89,
+     2.87,
+     2.868,
+     2.88,
+     2.98,
+     2.9,
+     2.89,
+     2.86,
+     2.87,
+     2.83,
+     2.83,
+     2.8,
+     2.82,
+     2.8,
+     2.82
+    ],
+    "l": [
+     3.2,
+     3.18,
+     3.15,
+     3.12,
+     2.915,
+     2.74,
+     2.78,
+     2.73,
+     2.6934,
+     2.86,
+     2.83,
+     2.82,
+     2.79,
+     2.79,
+     2.75,
+     2.74,
+     2.71,
+     2.72,
+     2.7,
+     2.715
+    ],
+    "c": [
+     3.24,
+     3.21,
+     3.18,
+     3.14,
+     2.93,
+     2.75,
+     2.81,
+     2.77,
+     2.84,
+     2.87,
+     2.86,
+     2.85,
+     2.86,
+     2.83,
+     2.79,
+     2.78,
+     2.79,
+     2.79,
+     2.71,
+     2.79
+    ],
+    "v": [
+     60927977,
+     65912320,
+     103171950,
+     94184897,
+     101480030,
+     124551006,
+     71214251,
+     66139441,
+     110285468,
+     66911411,
+     136428252,
+     80270280,
+     59075898,
+     54137069,
+     78506161,
+     76284372,
+     66326782,
+     52883758,
+     64845881,
+     54731071
+    ]
+   }
+  },
+  {
+   "code": "CC.BTCUSD",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "close": 46586.22,
+   "change_pct": -0.63,
+   "day_low": 45635.53,
+   "day_high": 47400.52,
+   "extended": "24/7",
+   "volume_ratio": null,
+   "unit": "BTC",
+   "candle": "Thu Dec 10 completed bar: closed $46,881 (-7.0%), range $46,654-50,432, giving back Wednesday's push; no close above $50,750 and still above $45,840. Fri bar (closes midnight ET, 1 PM SGT Sat) forming at $46,586 after a dip to $45,636, briefly under $45,840",
+   "status": "watching",
+   "verdict": "stand aside",
+   "entry": null,
+   "stop": null,
+   "targets": [],
+   "shares": 0,
+   "levels": {
+    "support": [
+     45635.53,
+     42889.0,
+     40820.78
+    ],
+    "resistance": [
+     47400.52,
+     50432.0,
+     50750.57,
+     51048.45
+    ]
+   },
+   "plan": "Stand aside, no position. Trigger unchanged: a completed daily close above $50,750, then a pullback that holds a higher low above ~$46.6k, stop under it, ~2R to $55.1k. A completed close below $45,840 opens $42.9k then the $40.8k Dec 5 low. Tuesday's run reviews the weekend bars; weekend and thin-liquidity wicks can run through levels.",
+   "bars": {
+    "t": [
+     "2026-11-22",
+     "2026-11-23",
+     "2026-11-24",
+     "2026-11-25",
+     "2026-11-26",
+     "2026-11-27",
+     "2026-11-28",
+     "2026-11-29",
+     "2026-11-30",
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-05",
+     "2026-12-06",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10",
+     "2026-12-11"
+    ],
+    "o": [
+     60073,
+     61170.53,
+     61193.87,
+     59739.01,
+     60384.81,
+     60496.92,
+     59859.29,
+     59314.71,
+     59935.62,
+     59547.16,
+     59627.3,
+     58860.5,
+     52750.7,
+     45437.91,
+     43021.32,
+     46390.52,
+     47398.66,
+     47285.11,
+     50428.4,
+     46887.25
+    ],
+    "h": [
+     61567.34,
+     64497.14,
+     61593.1,
+     60487,
+     61516.24,
+     62117.58,
+     60199.94,
+     60906.99,
+     60558.47,
+     61429,
+     60659.66,
+     59563.72,
+     53511.5,
+     45842.35,
+     47257.28,
+     48730.91,
+     48134.33,
+     51048.45,
+     50432.0,
+     47400.52
+    ],
+    "l": [
+     58652.72,
+     60284.31,
+     59194,
+     57212.7,
+     59847.93,
+     58723.05,
+     58884.13,
+     58200,
+     57790,
+     59192.99,
+     58729,
+     50750.57,
+     41801.2,
+     40820.78,
+     42889.0,
+     45840.02,
+     46160.01,
+     46800.01,
+     46653.98,
+     45635.53
+    ],
+    "c": [
+     61163.02,
+     61203.06,
+     59743.49,
+     60384.15,
+     60495.56,
+     59858.5,
+     59315.86,
+     59942.09,
+     59539.15,
+     59630.2,
+     58856.6,
+     52750.0,
+     45418.29,
+     43023.48,
+     46391.54,
+     47400.02,
+     47285.1,
+     50430.51,
+     46880.91,
+     46586.22
+    ],
+    "v": [
+     3792120,
+     4094991,
+     2749580,
+     4011924,
+     2049329,
+     2969113,
+     1058949,
+     1987368,
+     2498837,
+     2746075,
+     1740164,
+     17472199,
+     15769909,
+     17183213,
+     7384925,
+     6804602,
+     4398359,
+     6426899,
+     4634900,
+     2882802
+    ]
+   }
+  },
+  {
+   "code": "CC.GRAMUSD",
+   "ticker": "GRAM",
+   "name": "Gram (TON)",
+   "close": 0.778,
+   "change_pct": 4.99,
+   "day_low": 0.732,
+   "day_high": 0.783,
+   "extended": "24/7",
+   "volume_ratio": null,
+   "unit": "GRAM",
+   "candle": "Thu Dec 10 completed bar closed $0.741 (-5.4%), low $0.739, another lower low. Fri bar forming at $0.778 (+5.0%) after a new swing low of $0.732; turnover only ~$15k so far",
+   "status": "watching",
+   "verdict": "stand aside",
+   "entry": null,
+   "stop": null,
+   "targets": [],
+   "shares": 0,
+   "levels": {
+    "support": [
+     0.732,
+     0.674,
+     0.661
+    ],
+    "resistance": [
+     0.783,
+     0.795,
+     0.816,
+     0.865
+    ]
+   },
+   "plan": "Stand aside, no position. Lows keep stepping down ($0.744, $0.739, $0.732), so the $0.661-0.674 Dec 4-5 lows stay in play. Earliest setup unchanged: a completed daily close above $0.865, then a new higher low, stop below it, ~2R to $0.94. Moomoo GRAM turnover is thin (~$15-60k a day): one wick is never confirmation.",
+   "bars": {
+    "t": [
+     "2026-11-22",
+     "2026-11-23",
+     "2026-11-24",
+     "2026-11-25",
+     "2026-11-26",
+     "2026-11-27",
+     "2026-11-28",
+     "2026-11-29",
+     "2026-11-30",
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-05",
+     "2026-12-06",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10",
+     "2026-12-11"
+    ],
+    "o": [
+     0.951,
+     0.977,
+     0.985,
+     0.93,
+     0.964,
+     0.962,
+     0.978,
+     0.955,
+     0.98,
+     0.981,
+     0.971,
+     0.928,
+     0.859,
+     0.687,
+     0.771,
+     0.793,
+     0.794,
+     0.757,
+     0.783,
+     0.742
+    ],
+    "h": [
+     0.988,
+     1.02,
+     0.996,
+     0.972,
+     0.981,
+     1.005,
+     0.985,
+     0.984,
+     0.982,
+     1.007,
+     1.014,
+     0.938,
+     0.863,
+     0.79,
+     0.816,
+     0.811,
+     0.801,
+     0.795,
+     0.783,
+     0.783
+    ],
+    "l": [
+     0.931,
+     0.962,
+     0.935,
+     0.902,
+     0.935,
+     0.954,
+     0.951,
+     0.933,
+     0.944,
+     0.968,
+     0.924,
+     0.852,
+     0.661,
+     0.674,
+     0.76,
+     0.778,
+     0.753,
+     0.744,
+     0.739,
+     0.732
+    ],
+    "c": [
+     0.977,
+     0.989,
+     0.935,
+     0.967,
+     0.96,
+     0.976,
+     0.955,
+     0.979,
+     0.98,
+     0.969,
+     0.931,
+     0.865,
+     0.684,
+     0.772,
+     0.794,
+     0.793,
+     0.755,
+     0.783,
+     0.741,
+     0.778
+    ],
+    "v": [
+     8611089,
+     28460900,
+     22825449,
+     50402370,
+     24956830,
+     17555950,
+     27572390,
+     27940250,
+     21019570,
+     21131329,
+     27382559,
+     73922849,
+     91989520,
+     319334929,
+     58869120,
+     50735960,
+     40904690,
+     59625969,
+     21928539,
+     20230620
+    ]
+   }
+  }
+ ],
+ "events": [
+  {
+   "date": "2026-12-14",
+   "text": "ANT IPO quiet period ends: underwriters (Goldman, Morgan Stanley and others) expected to publish initiations (news reports)"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "ANT insider unlock: up to 303M shares (per prospectus, news reports)"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "Commerce Secretary Lutnick closed-door Senate Banking testimony on Nvidia"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "Quadruple witching (quarterly options and futures expiry)"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "ANT joins the Nasdaq-100 before the open (Nasdaq announcement); CME ANT single-stock futures launch (news reports)"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "US market half day (Christmas Eve); closed Dec 25"
+  },
+  {
+   "date": "2027-01-27",
+   "text": "Next Fed decision (Jan 26-27 meeting); ~80% odds of a 25 bp hike priced after CPI"
+  }
+ ],
+ "news": [
+  "Macro: S&P and Nasdaq rebounded Friday, Dow slipped; chips bounced (AVGO +8.7%, MU +6.6%) as Fed-hike fears hit debt-funded AI infrastructure (CoreWeave -7.2%). Senate advanced a stopgap to fund the government to Mar 19; final vote pending at the close.",
+  "NVDA: +1.6% after a new 52-week low; Huang told House Intelligence Nvidia will keep ownership of systems for overseas clouds (Dell -8.9%, HPE lower). Bill Gates called White House involvement in Nvidia's board 'very unusual'. Nvidia is topping up new-hire stock grants after a ~32% fall since November (Business Insider).",
+  "ANT: +4.7%; co-founder Tom Brown pledged one share each to ~20M US children via Trump Accounts (~$2.4B, ~8% of his stake). Underwriter quiet period ends Monday; 22 Buy ratings so far, average target ~$136. Anthropic said catastrophic-misalignment risk is still low but has risen since August.",
+  "GRAB: no new company news; +3.0% with the market. Analysts: DBS Buy $5, BofA Buy $4.20, Barclays Buy $4.",
+  "BTC/GRAM: TD Cowen cut its end-2027 BTC target 35% to ~$104k on quantum/AI-encryption fears; Coinbase plans 100% quantum-resistant BTC storage by Jan 19; analyst Benjamin Cowen warns of a possible $40-42k retest. No material GRAM news."
+ ],
+ "log": [
+  {
+   "date": "2026-11-30",
+   "text": "No new session (run before Monday open). All plans unchanged: GRAB hold, stop $2.68; ANT wait for pullback; NVDA stand aside."
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Mon session: GRAB held above $2.80, hold, stop $2.68. ANT ran to $106.45 without the $86–87 pullback; old setup cancelled unfilled, new watch: pullback to ~$98, stop $92.70, 47 sh. NVDA closed above $151.98 but stays stand aside through the Dec 1/Dec 3 hearings."
+  },
+  {
+   "date": "2026-12-01",
+   "text": "Tue session: GRAB held above $2.80 (low $2.82), hold, stop $2.68. ANT rose to $110.76, low $101.40 missed the $97–99 zone, no fill, plan unchanged. NVDA gapped to $156.67, rejected at $159.92; stays stand aside through Dec 3/Dec 4."
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Wed session: GRAB dipped to $2.79 but closed $2.86, hold, stop $2.68. ANT rose to $111.78, low $106.31 missed the $97-99 zone, no fill, plan unchanged. NVDA fell to $151.72, below the $153.5-155.5 gap zone; old post-Dec 4 entry cancelled, new watch at $146.6-149 support (entry ~$150, stop $144.90). Stays stand aside through Dec 3/Dec 4."
+  },
+  {
+   "date": "2026-12-02",
+   "text": "BTC added to the daily check at $59,249 (live; last completed close $59,630): stand aside inside the $57.2k-$62.1k range, no position. Re-run of the Wed session with no plan changes for NVDA, ANT and GRAB."
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Re-run before Thursday's US open (session still Wed Dec 2): NVDA, ANT and GRAB plans unchanged. Pre-market NVDA $147.26 (testing $146.6-149), ANT $115.96 (above $115.10, context only), GRAB $2.82 (stop $2.68 intact)."
+  },
+  {
+   "date": "2026-12-03",
+   "text": "BTC: Dec 2 completed bar closed $58,857 inside the range (no trigger). Live crash to $50,751 (-11.5%) after the Big Tech/NSA encryption warning breaks the $55.1k low; stand aside, no long into the breakdown."
+  },
+  {
+   "date": "2026-12-03",
+   "text": "GRAM (Gram, formerly Toncoin) added to the daily check at $0.868 live (last completed close $0.931): stand aside, no position."
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Thu session: NVDA dipped to $146.10, held above $144.90 and closed $150.57; stays stand aside until the Dec 4 10-Q, plan unchanged. GRAB low $2.79, closed $2.83: hold, stop $2.68. ANT closed $121.04 above the $115.10 IPO-day high; the $97-99 pullback watch is cancelled unfilled; new watch: pullback to ~$116.50, stop $109.80, 37 sh, T1 $129.90, T2 $136.60."
+  },
+  {
+   "date": "2026-12-03",
+   "text": "BTC and GRAM: no new completed daily bar (Thu bars close at midnight ET). Live BTC $53,805 (low $50,751), GRAM $0.876 (low $0.852): both stand aside, no position."
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Fri session: NVDA gapped down on the delayed 10-Q and closed $138.81, below $144.90: the $146-149 watch is cancelled unfilled, stand aside."
+  },
+  {
+   "date": "2026-12-04",
+   "text": "ANT flushed to $111.52 (did not hold the $115.10-117 zone, stop level $109.80 not reached) and closed at a record $126.00: no entry under the plan rules; watch cancelled, stand aside into the Dec 15 unlock."
+  },
+  {
+   "date": "2026-12-04",
+   "text": "GRAB low $2.75, closed $2.79: hold, stop $2.68 unchanged."
+  },
+  {
+   "date": "2026-12-04",
+   "text": "BTC Dec 3 bar closed $52,750, confirming the breakdown below $55.1k; live $48,093 (low $47,414). GRAM Dec 3 closed $0.865; live $0.779 (new low $0.775). Both stand aside, no position."
+  },
+  {
+   "date": "2026-12-07",
+   "text": "Mon session: NVDA fell to $126.54 (near the $124.30 Nov 20 low and the 200-week average) and closed $130.87: stand aside, no setup."
+  },
+  {
+   "date": "2026-12-07",
+   "text": "ANT fell 8.2% to $115.68 (low $113.73, above the $111.52 Friday low): stand aside into the Dec 15 unlock."
+  },
+  {
+   "date": "2026-12-07",
+   "text": "GRAB low $2.74, closed $2.78: hold, stop $2.68 unchanged."
+  },
+  {
+   "date": "2026-12-07",
+   "text": "Weekend crypto bars: BTC Fri $45,418, Sat $43,023 (low $40,821), Sun $46,392 (higher low $42,889); GRAM Fri $0.684 (low $0.661), Sat $0.772, Sun $0.794. Neither closed above its trigger ($50,750 / $0.865): both stand aside, no position."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Tue session: NVDA closed $129.86 (low $128.75), above $124.30: stand aside, no setup. ANT undercut $111.52 to $110.48 and closed $116.80: stand aside into the Dec 15 unlock."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "GRAB low $2.71 (3 cents above the stop), closed $2.79: hold, stop $2.68 unchanged."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "BTC Mon bar closed $47,400 and GRAM $0.793, both below their triggers ($50,750 / $0.865): stand aside, no position. GRAM live $0.758 is testing the $0.760 higher low."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Wed session: NVDA retested $128.75 and closed $132.82 (+2.3%), below the $136.51 trigger: stand aside; 10-Q filed after the close. ANT closed $118.47 (high $121.55, low $114.36): stand aside into the Dec 15 unlock."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "GRAB low $2.72, closed $2.79: hold, stop $2.68 unchanged."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "BTC Tue bar closed $47,285 (below $50,750): stand aside; Wed bar live $50,080, above the trigger intraday but not completed. GRAM Tue bar closed $0.755, below the $0.760 higher low (structure failed); live $0.782 after a $0.744 low: stand aside."
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Thu session (CPI 3.7%, SPY -2.9%): NVDA fell 5.5% to $125.57 (low $125.08), breaking the $128.75 higher low: stand aside, next support $124.30. ANT spiked to $124.29 then closed $116.20: stand aside into the Dec 15 unlock."
+  },
+  {
+   "date": "2026-12-10",
+   "text": "GRAB closed $2.71, below the $2.74 warning level (low $2.70, 2 cents above the stop): hold, stop $2.68 unchanged; gap risk flagged."
+  },
+  {
+   "date": "2026-12-10",
+   "text": "BTC Wed bar closed $50,431, just below the $50,750 trigger: no trigger, stand aside; Thu bar live $47,350. GRAM Wed bar closed $0.783 (below $0.865); live $0.748 after a new $0.742 low: stand aside."
+  },
+  {
+   "date": "2026-12-11",
+   "text": "Fri session: NVDA undercut $124.30 to a new 52-week low of $123.88 and closed $127.53 (+1.6%): stand aside, no setup. ANT rallied 4.7% to $121.64 but stalled at $124.00 under Thursday's $124.29: stand aside into the Dec 15 unlock."
+  },
+  {
+   "date": "2026-12-11",
+   "text": "GRAB low $2.715, closed $2.79 (back above $2.74, 1 cent short of the $2.80 that cancels the warning): hold, stop $2.68 unchanged."
+  },
+  {
+   "date": "2026-12-11",
+   "text": "BTC Thu bar closed $46,881 (below $50,750, above $45,840): stand aside; Fri bar live $46,586 after a $45,636 dip. GRAM Thu bar closed $0.741 (lower low $0.739); live $0.778 after a new $0.732 low: stand aside."
+  }
+ ]
+}
